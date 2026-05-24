@@ -6,7 +6,6 @@ import trabalho.model.Opcao;
 import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.TimeUnit;
 
-// Falta implementar os métodos e integrar com o RMI
 public class JogoService {
     private Opcao jogadaJ1, jogadaJ2;
     private CountDownLatch latch = new CountDownLatch(2);
@@ -28,6 +27,7 @@ public class JogoService {
         }
         String resultado = calcularResultado();
         resetar();
+        System.out.println("Partida Finalizada! Aguardando novas conexões");
         return resultado;
     }
 

@@ -17,7 +17,7 @@ public class JogoRemoteImpl extends UnicastRemoteObject
     }
 
     @Override
-    public synchronized String jogar(int idJogador, Opcao opcao)
+    public String jogar(int idJogador, Opcao opcao)
             throws RemoteException, InterruptedException {
 
         System.out.println("Jogador "
